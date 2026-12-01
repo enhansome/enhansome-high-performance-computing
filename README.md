@@ -20,6 +20,7 @@ A curated list of awesome high performance computing resources.
 * [People](#people)
 * [Resources](#resources)
 * [Other Curated Lists](#other-curated-lists)
+* [Contributing](#contributing)
 * [Acknowledgements](#acknowledgements)
 
 ## General Info
@@ -49,35 +50,35 @@ A curated list of awesome high performance computing resources.
 
 #### Popular HPC Programming Libraries/APIs/Tools/Standards/Simulators
 
-* [DeepSpeed](https://github.com/microsoft/DeepSpeed) ⭐ 43,376 | 🐛 1,588 | 🌐 Python | 📅 2026-11-30 - An easy-to-use deep learning optimization software suite that enables unprecedented scale and speed for Deep Learning Training and Inference
+* [DeepSpeed](https://github.com/microsoft/DeepSpeed) ⭐ 43,382 | 🐛 1,596 | 🌐 Python | 📅 2026-11-30 - An easy-to-use deep learning optimization software suite that enables unprecedented scale and speed for Deep Learning Training and Inference
 * [Taichi](https://github.com/taichi-dev/taichi) ⭐ 28,479 | 🐛 926 | 🌐 C++ | 📅 2026-10-05 - Parallel programming language for high-performance numerical computations in Python
 * [Codon](https://github.com/exaloop/codon) ⭐ 16,866 | 🐛 101 | 🌐 Python | 📅 2026-11-28 - high-performance Python compiler that compiles Python code to native machine code without any runtime overhead
-* [Zluda](https://github.com/vosen/ZLUDA) ⭐ 15,243 | 🐛 165 | 🌐 Rust | 📅 2026-11-23 - Run unmodified CUDA applications with near-native performance on Intel AMD GPUs.
+* [Zluda](https://github.com/vosen/ZLUDA) ⭐ 15,243 | 🐛 165 | 🌐 Rust | 📅 2026-12-01 - Run unmodified CUDA applications with near-native performance on Intel AMD GPUs.
 * [Horovod](https://github.com/horovod/horovod) ⚠️ Archived - Distributed deep learning training framework for TensorFlow, Keras, PyTorch, and Apache MXNet
-* [Taskflow](https://github.com/taskflow/taskflow) ⭐ 12,260 | 🐛 41 | 🌐 C++ | 📅 2026-10-15 - A Modern C++ Parallel Task Programming Library
-* [highway](https://github.com/google/highway) ⭐ 5,999 | 🐛 75 | 🌐 C++ | 📅 2026-11-27 - Performance portable SIMD intrinsics
-* [HIP](https://github.com/ROCm-Developer-Tools/HIP) ⭐ 4,435 | 🐛 43 | 🌐 C++ | 📅 2026-11-28 - HIP is a C++ Runtime API and Kernel Language for AMD/Nvidia GPU
-* [CUDA-oxide](https://github.com/NVlabs/cuda-oxide) ⭐ 4,120 | 🐛 225 | 🌐 Rust | 📅 2026-11-29 - custom rustc backend for compiling GPU kernels in pure Rust
+* [Taskflow](https://github.com/taskflow/taskflow) ⭐ 12,261 | 🐛 41 | 🌐 C++ | 📅 2026-10-15 - A Modern C++ Parallel Task Programming Library
+* [highway](https://github.com/google/highway) ⭐ 6,002 | 🐛 76 | 🌐 C++ | 📅 2026-12-01 - Performance portable SIMD intrinsics
+* [HIP](https://github.com/ROCm-Developer-Tools/HIP) ⭐ 4,437 | 🐛 43 | 🌐 C++ | 📅 2026-11-28 - HIP is a C++ Runtime API and Kernel Language for AMD/Nvidia GPU
+* [CUDA-oxide](https://github.com/NVlabs/cuda-oxide) ⭐ 4,124 | 🐛 223 | 🌐 Rust | 📅 2026-11-30 - custom rustc backend for compiling GPU kernels in pure Rust
 * [CAF](https://github.com/actor-framework/actor-framework) ⭐ 3,446 | 🐛 66 | 🌐 C++ | 📅 2026-11-27 - An Open Source Implementation of the Actor Model in C++
-* [Intel ISPC](https://github.com/ispc/ispc) ⭐ 2,997 | 🐛 248 | 🌐 C++ | 📅 2026-11-29 - SPMD compiler
-* [HPX](https://github.com/STEllAR-GROUP/hpx) ⭐ 2,962 | 🐛 159 | 🌐 C++ | 📅 2026-11-30 - A C++ Standard Library for Concurrency and Parallelism
-* [Kokkos](https://github.com/kokkos/kokkos) ⭐ 2,762 | 🐛 470 | 🌐 C++ | 📅 2026-11-28 - A C++ Programming Model for Writing Performance Portable Applications on HPC platforms
-* [Kompute](https://github.com/KomputeProject/kompute) ⭐ 2,587 | 🐛 79 | 🌐 C++ | 📅 2026-08-15 - The general purpose GPU compute framework for cross vendor graphics cards (AMD, Qualcomm, NVIDIA & friends)
-* [UCX](https://github.com/openucx/ucx#using-ucx) ⭐ 1,754 | 🐛 950 | 🌐 C | 📅 2026-11-29 - Optimized production proven-communication framework
+* [Intel ISPC](https://github.com/ispc/ispc) ⭐ 2,997 | 🐛 248 | 🌐 C++ | 📅 2026-12-01 - SPMD compiler
+* [HPX](https://github.com/STEllAR-GROUP/hpx) ⭐ 2,963 | 🐛 158 | 🌐 C++ | 📅 2026-12-01 - A C++ Standard Library for Concurrency and Parallelism
+* [Kokkos](https://github.com/kokkos/kokkos) ⭐ 2,764 | 🐛 472 | 🌐 C++ | 📅 2026-12-01 - A C++ Programming Model for Writing Performance Portable Applications on HPC platforms
+* [Kompute](https://github.com/KomputeProject/kompute) ⭐ 2,588 | 🐛 79 | 🌐 C++ | 📅 2026-08-15 - The general purpose GPU compute framework for cross vendor graphics cards (AMD, Qualcomm, NVIDIA & friends)
+* [UCX](https://github.com/openucx/ucx#using-ucx) ⭐ 1,756 | 🐛 953 | 🌐 C | 📅 2026-12-01 - Optimized production proven-communication framework
 * [Pyper](https://github.com/pyper-dev/pyper) ⭐ 1,517 | 🐛 5 | 🌐 Python | 📅 2025-02-04 - concurrent python made simple
 * [RaftLib](https://github.com/RaftLib/RaftLib) ⭐ 1,000 | 🐛 32 | 🌐 C++ | 📅 2024-01-02 - A C++ Library for Enabling Stream and Dataflow Parallel Computation
 * [Legate](https://github.com/nv-legate/legate.numpy) ⚠️ Archived - Nvidia replacement for numpy based on Legion
-* [Legion](https://github.com/StanfordLegion/legion) ⭐ 778 | 🐛 309 | 🌐 C++ | 📅 2026-10-04 - Distributed heterogeneous programming library
+* [Legion](https://github.com/StanfordLegion/legion) ⭐ 778 | 🐛 310 | 🌐 C++ | 📅 2026-10-04 - Distributed heterogeneous programming library
 * [Transwarp](https://github.com/bloomen/transwarp) ⭐ 632 | 🐛 3 | 🌐 C++ | 📅 2023-05-18 - A Header-only C++ Library for Task Concurrency
-* [RAJA](https://github.com/LLNL/RAJA) ⭐ 608 | 🐛 197 | 🌐 C++ | 📅 2026-11-26 - Architecture and programming model portability for HPC applications
-* [HyperQueue](https://github.com/It4innovations/hyperqueue) ⭐ 578 | 🐛 46 | 🌐 Rust | 📅 2026-11-29 - HyperQueue is a tool designed to simplify execution of large workflows (task graphs) on HPC clusters.
+* [RAJA](https://github.com/LLNL/RAJA) ⭐ 608 | 🐛 197 | 🌐 C++ | 📅 2026-12-01 - Architecture and programming model portability for HPC applications
+* [HyperQueue](https://github.com/It4innovations/hyperqueue) ⭐ 579 | 🐛 46 | 🌐 Rust | 📅 2026-11-30 - HyperQueue is a tool designed to simplify execution of large workflows (task graphs) on HPC clusters.
 * [mpi4jax](https://github.com/mpi4jax/mpi4jax) ⭐ 552 | 🐛 25 | 🌐 Python | 📅 2026-11-24 - Zero-copy mpi for jax arrays
-* [Kubeflow MPI Operator](https://github.com/kubeflow/mpi-operator) ⭐ 543 | 🐛 109 | 🌐 Go | 📅 2026-11-27 - MPI Operator for Kubeflow
+* [Kubeflow MPI Operator](https://github.com/kubeflow/mpi-operator) ⭐ 543 | 🐛 110 | 🌐 Go | 📅 2026-11-30 - MPI Operator for Kubeflow
 * [async-rdma](https://github.com/datenlord/async-rdma) ⭐ 441 | 🐛 22 | 🌐 Rust | 📅 2023-11-21 - A framework for writing RDMA applications with high-level abstraction and asynchronous APIs
-* [alpaka](https://github.com/alpaka-group/alpaka) ⭐ 436 | 🐛 246 | 🌐 C++ | 📅 2026-11-27 - The alpaka library is a header-only C++17 abstraction library for accelerator development
+* [alpaka](https://github.com/alpaka-group/alpaka) ⭐ 436 | 🐛 242 | 🌐 C++ | 📅 2026-11-30 - The alpaka library is a header-only C++17 abstraction library for accelerator development
 * [Galois](https://github.com/IntelligentSoftwareSystems/Galois) ⭐ 357 | 🐛 65 | 🌐 C++ | 📅 2024-05-16 - A C++ Library to Ease Parallel Programming with Irregular Parallelism
 * [FastFlow](https://github.com/fastflow/fastflow) ⭐ 318 | 🐛 34 | 🌐 C++ | 📅 2026-06-14 - High-performance Parallel Patterns in C++
-* [Dispenso](https://github.com/facebookincubator/dispenso) ⭐ 313 | 🐛 12 | 🌐 C++ | 📅 2026-11-27 - Meta/facebook C++ Task Library
+* [Dispenso](https://github.com/facebookincubator/dispenso) ⭐ 313 | 🐛 24 | 🌐 C++ | 📅 2026-12-01 - Meta/facebook C++ Task Library
 * [Heteroflow](https://github.com/Heteroflow/Heteroflow) ⭐ 112 | 🐛 1 | 🌐 C++ | 📅 2019-12-19 - Concurrent CPU-GPU Task Programming using Modern C++
 * [Pyfi](https://github.com/radiantone/pyfi) ⭐ 11 | 🐛 0 | 📅 2022-10-22 - Distributed flow and computation system
 * [Scalix](https://github.com/NAGAGroup/Scalix) ⚠️ Archived - Data parallel computing framework
@@ -90,7 +91,7 @@ A curated list of awesome high performance computing resources.
 * [CUDA](https://developer.nvidia.com/cuda-toolkit) - High performance NVIDIA GPU acceleration
 * [dask](https://dask.org) - Dask provides advanced parallelism for analytics, enabling performance at scale for the tools you love
 * [DeterminedAI](https://www.determined.ai/) - Distributed deep learning
-* [Faber](https://faberlang.dev) - Experimental statically typed compute language for coding agents and human readers; tensor shapes live in the type, kernels run on CPU, CUDA and Metal device routes, and programs compile to Rust, C, Go, Swift and more
+* [Faber](https://faberlang.dev) - Experimental statically typed compute language for coding agents and human readers; tensor shapes live in the type, kernels run on CPU, CUDA and Metal device routes, and programs compile to Rust, C, Go, Swift and more `AI-generated`
 * [Halide](https://halide-lang.org/index.html#gettingstarted) - A language for fast, portable computation on images and tensors
 * [HPC-X](https://developer.nvidia.com/networking/hpc-x) - Nvidia implementation of MPI
 * [ISPC](https://ispc.github.io/) - An open-source compiler for high-performance SIMD programming on the CPU and GPU
@@ -132,7 +133,7 @@ A curated list of awesome high performance computing resources.
 #### Cluster Hardware Discovery Tools
 
 * [cpufetch](https://github.com/Dr-Noob/cpufetch) ⭐ 2,167 | 🐛 141 | 🌐 C | 📅 2025-11-01 - A simple yet fancy CPU architecture fetching tool.
-* [Likwid](https://github.com/RRZE-HPC/likwid) ⭐ 1,968 | 🐛 98 | 🌐 C | 📅 2026-11-25 - Provides all information about the supercomputer/cluster.
+* [Likwid](https://github.com/RRZE-HPC/likwid) ⭐ 1,968 | 🐛 98 | 🌐 C | 📅 2026-11-30 - Provides all information about the supercomputer/cluster.
 * [PRK - Parallel Research Kernels](https://github.com/ParRes/Kernels) ⭐ 478 | 🐛 29 | 🌐 C | 📅 2026-10-10 - A collection of kernels for parallel programming research.
 * [gpufetch](https://github.com/Dr-Noob/gpufetch) ⭐ 206 | 🐛 36 | 🌐 C++ | 📅 2026-09-12 - A tool similar to cpufetch, but for fetching GPU architecture.
 * [cpuid](https://en.wikipedia.org/wiki/CPUID) - A software instruction available on Intel, AMD, and other processors that can be used to determine processor type and features.
@@ -143,12 +144,12 @@ A curated list of awesome high performance computing resources.
 
 #### Cluster Management/Tools/Schedulers/Stacks
 
-* [DeepOps](https://github.com/NVIDIA/deepops) ⭐ 1,499 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - Nvidia's GPU infrastructure and automation tools for Kubernetes and Slurm clusters.
-* [Spinifex](https://github.com/mulgadc/spinifex) ⭐ 441 | 🐛 13 | 🌐 Go | 📅 2026-11-30 - Open-source, AWS-compatible private cloud for CPU and GPU clusters, with KVM instances, GPU passthrough, EBS, S3 and VPC on your own hardware.
-* [Bluebanquise](https://github.com/bluebanquise/bluebanquise) ⭐ 166 | 🐛 43 | 🌐 Python | 📅 2026-11-26 - An open-source cluster management tool.
+* [DeepOps](https://github.com/NVIDIA/deepops) ⭐ 1,500 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - Nvidia's GPU infrastructure and automation tools for Kubernetes and Slurm clusters.
+* [Spinifex](https://github.com/mulgadc/spinifex) ⭐ 442 | 🐛 11 | 🌐 Go | 📅 2026-12-01 - Open-source, AWS-compatible private cloud for CPU and GPU clusters, with KVM instances, GPU passthrough, EBS, S3 and VPC on your own hardware.
+* [Bluebanquise](https://github.com/bluebanquise/bluebanquise) ⭐ 166 | 🐛 43 | 🌐 Python | 📅 2026-12-01 - An open-source cluster management tool.
 * [lazyslurm](https://github.com/hill/lazyslurm) ⭐ 89 | 🐛 2 | 🌐 Rust | 📅 2026-08-09 - A lazygit-style terminal UI for Slurm. Monitor jobs, tail logs, and inspect nodes and partitions.
-* [Velda](https://github.com/velda-io/velda) ⭐ 83 | 🐛 2 | 🌐 Go | 📅 2026-11-29 - A modern cluster management and job scheduler, with personalizable dev-containers and scale-to-cloud capabilities.
-* [Open Cluster Scheduler](https://github.com/hpc-gridware/clusterscheduler/) ⭐ 57 | 🐛 4 | 🌐 C++ | 📅 2026-11-28 - A scalable HPC/AI workload manager based on SGE.
+* [Velda](https://github.com/velda-io/velda) ⭐ 82 | 🐛 2 | 🌐 Go | 📅 2026-11-30 - A modern cluster management and job scheduler, with personalizable dev-containers and scale-to-cloud capabilities.
+* [Open Cluster Scheduler](https://github.com/hpc-gridware/clusterscheduler/) ⭐ 57 | 🐛 4 | 🌐 C++ | 📅 2026-12-01 - A scalable HPC/AI workload manager based on SGE.
 * [Ruse](https://github.com/JanneM/Ruse) ⭐ 24 | 🐛 2 | 🌐 C | 📅 2026-04-14 - A tool for managing software environments in HPC clusters.
 * [slurm-why](https://github.com/ajinkyakadam/slurm-why) ⭐ 3 | 🐛 0 | 🌐 Go | 📅 2026-10-11 - Plain-English diagnoses for confusing Slurm job states (OOM kills, pending-reason codes, impossible requests) instead of decoding raw sacct/squeue/scontrol output by hand.
 * [MrPackMod](https://github.com/VictorEijkhout/MrPackMod) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-12-27 - TACC Alternative to Easybuild/Spack
@@ -197,21 +198,23 @@ A curated list of awesome high performance computing resources.
 
 #### Development/Workflow/Monitoring Tools for HPC
 
-* [Grafana](https://github.com/grafana/grafana) ⭐ 78,335 | 🐛 3,271 | 🌐 Go | 📅 2026-11-29 - Open-source platform for monitoring and observability, visualizing metrics.
-* [Vaex](https://github.com/vaexio/vaex) ⭐ 8,519 | 🐛 552 | 🌐 Python | 📅 2026-11-06 - A Python library for lazy Out-of-Core DataFrames (similar to Pandas), to visualize and explore big tabular datasets.
+* [Grafana](https://github.com/grafana/grafana) ⭐ 78,365 | 🐛 3,255 | 🌐 Go | 📅 2026-12-01 - Open-source platform for monitoring and observability, visualizing metrics.
+* [Vaex](https://github.com/vaexio/vaex) ⭐ 8,518 | 🐛 554 | 🌐 Python | 📅 2026-11-06 - A Python library for lazy Out-of-Core DataFrames (similar to Pandas), to visualize and explore big tabular datasets.
 * [genv](https://github.com/run-ai/genv) ⚠️ Archived - GPU Environment Management for managing and scheduling GPU resources.
 * [redun](https://github.com/insitro/redun) ⭐ 609 | 🐛 35 | 🌐 Python | 📅 2026-11-18 - Workflow engine that emphasizes simplicity, reliability, and scalability.
 * [slurm docker cluster](https://github.com/giovtorres/slurm-docker-cluster) ⭐ 561 | 🐛 2 | 🌐 Shell | 📅 2026-10-19 - A Slurm cluster implemented using Docker containers, for development and testing.
 * [ruptime](https://github.com/alexmyczko/ruptime) ⭐ 214 | 🐛 5 | 🌐 Shell | 📅 2026-10-23 - A utility for monitoring the status of computational jobs and systems.
 * [Stui slurm dashboard for the terminal](https://github.com/mil-ad/stui) ⭐ 104 | 🐛 17 | 🌐 Python | 📅 2026-02-15 - A terminal-based UI for managing and monitoring Slurm clusters.
-* [perun](https://github.com/Helmholtz-AI-Energy/perun) ⭐ 95 | 🐛 20 | 🌐 Python | 📅 2026-11-26 - Energy monitor for HPC systems, focusing on performance and energy efficiency.
-* [arbiter2](https://github.com/CHPC-UofU/arbiter2) ⭐ 84 | 🐛 6 | 🌐 Python | 📅 2026-11-23 - Monitors and protects interactive nodes with cgroups.
+* [perun](https://github.com/Helmholtz-AI-Energy/perun) ⭐ 95 | 🐛 20 | 🌐 Python | 📅 2026-11-30 - Energy monitor for HPC systems, focusing on performance and energy efficiency.
+* [arbiter2](https://github.com/CHPC-UofU/arbiter2) ⭐ 84 | 🐛 6 | 🌐 Python | 📅 2026-11-30 - Monitors and protects interactive nodes with cgroups.
 * [remora](https://github.com/TACC/remora) ⭐ 67 | 🐛 20 | 🌐 Shell | 📅 2026-10-09 - Tool for monitoring and reporting the performance of batch jobs on HPC systems.
+* [Horus Runtime](https://github.com/temple-compute/horus-runtime) ⭐ 51 | 🐛 28 | 🌐 Python | 📅 2026-11-20 - Reproducible scientific workflows in YAML or Python that run unchanged on a laptop, a remote machine or a Slurm cluster, with artifact tracking and incremental re-runs.
 * [HPC Rocket](https://github.com/SvenMarcus/hpc-rocket) ⭐ 30 | 🐛 8 | 🌐 Python | 📅 2026-02-04 - Allows submitting Slurm jobs in Continuous Integration (CI) pipelines.
-* [srunx](https://github.com/ksterx/srunx) ⭐ 23 | 🐛 4 | 🌐 Python | 📅 2026-11-21 - Python toolkit for managing SLURM jobs and workflows. Provides a CLI (sbatch / squeue / scancel parity), a FastAPI Web UI, an MCP server for natural-language control from Claude, YAML workflows with parameter sweeps and inter-job dependencies, GPU resource monitoring, SSH-based remote execution with rsync project sync, and Slack notifications.
+* [srunx](https://github.com/ksterx/srunx) ⭐ 23 | 🐛 4 | 🌐 Python | 📅 2026-12-01 - Python toolkit for managing SLURM jobs and workflows. Provides a CLI (sbatch / squeue / scancel parity), a FastAPI Web UI, an MCP server for natural-language control from Claude, YAML workflows with parameter sweeps and inter-job dependencies, GPU resource monitoring, SSH-based remote execution with rsync project sync, and Slack notifications.
 * [slop](https://github.com/buzh/slop) ⭐ 17 | 🐛 3 | 🌐 Python | 📅 2026-06-09 - "top"-like command for slurm clusters
 * [Slurmvision slurm dashboard](https://github.com/Ruunyox/slurmvision) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2023-11-13 - A dashboard for monitoring and managing Slurm jobs.
 * [HPC Client GUI](https://github.com/mskomek/hpc-client-gui) ⭐ 6 | 🐛 10 | 🌐 Python | 📅 2026-11-27 - A cross-platform desktop client for SSH, SFTP, remote file management, Slurm job submission and monitoring, terminal workflows, and optional X11 forwarding. Runs locally and requires no server-side installation. Source-available for noncommercial use.
+* [Quachem Workbench](https://github.com/quachem/quachem-workbench) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Quantum chemistry workbench that writes and submits Slurm batch scripts for PySCF and GPU4PySCF jobs and copies the results back.
 * [Apache Airflow](https://airflow.apache.org/) - A platform to programmatically author, schedule, and monitor workflows.
 * [Apptainer (formerly Singularity)](https://singularity.lbl.gov/) - Container platform designed for scientific and high-performance computing (HPC) environments.
 * [Charliecloud](https://charliecloud.io/) - Lightweight container solution for high-performance computing (HPC).
@@ -228,7 +231,8 @@ A curated list of awesome high performance computing resources.
 
 #### Debugging Tools for HPC
 
-* [seer modern gui for gdb](https://github.com/epasveer/seer) ⭐ 3,468 | 🐛 37 | 🌐 C++ | 📅 2026-11-29 - A graphical user interface for GDB, aiming to improve the debugging experience with modern features and visuals.
+* [seer modern gui for gdb](https://github.com/epasveer/seer) ⭐ 3,468 | 🐛 36 | 🌐 C++ | 📅 2026-12-01 - A graphical user interface for GDB, aiming to improve the debugging experience with modern features and visuals.
+* [cuda4cpu](https://github.com/javier-cabezas/cuda4cpu) ⭐ 9 | 🐛 0 | 🌐 C++ | 📅 2026-11-29 - Run CUDA and HIP programs on the CPU, unmodified, to debug kernels with gdb, AddressSanitizer and Valgrind, and find missing barriers and thread-order bugs without a GPU. `AI-generated`
 * [ddt](https://www.arm.com/products/development-tools/server-and-hpc/forge/ddt) - A powerful debugger designed for developers to solve complex problems on multi-threaded and multi-process environments in HPC.
 * [marmot MPI checker](https://www.lrz.de/services/software/parallel/marmot/) - A tool for detecting and reporting issues in MPI (Message Passing Interface) applications.
 * [python debugging tools](https://wiki.python.org/moin/PythonDebuggingTools) - A collection of tools for debugging Python applications, including pdb and other utilities.
@@ -237,14 +241,14 @@ A curated list of awesome high performance computing resources.
 
 #### Performance/Benchmark Tools for HPC
 
-* [Hyperfine](https://github.com/sharkdp/hyperfine) ⭐ 29,409 | 🐛 85 | 🌐 Rust | 📅 2026-11-01 - A command-line benchmarking tool that provides a simple and user-friendly means to compare the performance of commands, featuring statistical analysis across multiple runs.
-* [scalene](https://github.com/plasma-umass/scalene) ⭐ 13,564 | 🐛 153 | 🌐 Python | 📅 2026-11-26 - A high-performance, high-precision CPU, GPU, and memory profiler for Python.
-* [Google benchmark](https://github.com/google/benchmark) ⭐ 10,547 | 🐛 166 | 🌐 C++ | 📅 2026-11-27 - A microbenchmark support library for C++ that tracks performance over time.
-* [speedscope](https://github.com/jlfwong/speedscope) ⭐ 6,792 | 🐛 162 | 🌐 TypeScript | 📅 2026-05-15 - An interactive, web-based viewer for performance profiles of software. It supports various formats and provides a flamegraph visualization to identify hot paths efficiently.
-* [Hotspot](https://github.com/KDAB/hotspot/) ⭐ 5,218 | 🐛 82 | 🌐 C++ | 📅 2026-11-15 - The Linux perf GUI for in-depth performance analysis and visualization of software behavior.
-* [bytehound memory profiler](https://github.com/koute/bytehound) ⭐ 4,815 | 🐛 53 | 🌐 C | 📅 2023-07-28 - A detailed memory profiler for tracking down memory issues and leaks.
-* [Phoronix Test Suite](https://github.com/phoronix-test-suite/phoronix-test-suite) ⭐ 3,166 | 🐛 278 | 🌐 PHP | 📅 2026-11-22 - Benchmarking suite for Linux
-* [ngstress](https://github.com/ColinIanKing/stress-ng) ⭐ 2,832 | 🐛 1 | 🌐 C | 📅 2026-11-28 - A versatile tool for stressing various subsystems of a computer to find hardware faults or to benchmark performance.
+* [Hyperfine](https://github.com/sharkdp/hyperfine) ⭐ 29,423 | 🐛 87 | 🌐 Rust | 📅 2026-11-01 - A command-line benchmarking tool that provides a simple and user-friendly means to compare the performance of commands, featuring statistical analysis across multiple runs.
+* [scalene](https://github.com/plasma-umass/scalene) ⭐ 13,566 | 🐛 153 | 🌐 Python | 📅 2026-11-26 - A high-performance, high-precision CPU, GPU, and memory profiler for Python.
+* [Google benchmark](https://github.com/google/benchmark) ⭐ 10,546 | 🐛 164 | 🌐 C++ | 📅 2026-11-30 - A microbenchmark support library for C++ that tracks performance over time.
+* [speedscope](https://github.com/jlfwong/speedscope) ⭐ 6,794 | 🐛 162 | 🌐 TypeScript | 📅 2026-05-15 - An interactive, web-based viewer for performance profiles of software. It supports various formats and provides a flamegraph visualization to identify hot paths efficiently.
+* [Hotspot](https://github.com/KDAB/hotspot/) ⭐ 5,219 | 🐛 82 | 🌐 C++ | 📅 2026-11-15 - The Linux perf GUI for in-depth performance analysis and visualization of software behavior.
+* [bytehound memory profiler](https://github.com/koute/bytehound) ⭐ 4,816 | 🐛 53 | 🌐 C | 📅 2023-07-28 - A detailed memory profiler for tracking down memory issues and leaks.
+* [Phoronix Test Suite](https://github.com/phoronix-test-suite/phoronix-test-suite) ⭐ 3,169 | 🐛 281 | 🌐 PHP | 📅 2026-11-22 - Benchmarking suite for Linux
+* [ngstress](https://github.com/ColinIanKing/stress-ng) ⭐ 2,833 | 🐛 1 | 🌐 C | 📅 2026-11-30 - A versatile tool for stressing various subsystems of a computer to find hardware faults or to benchmark performance.
 * [pmu-tools (toplev)](https://github.com/andikleen/pmu-tools) ⭐ 2,260 | 🐛 196 | 🌐 Python | 📅 2026-07-24 - Performance monitoring tools for modern Intel CPUs, offering detailed insights into hardware and application performance.
 * [Palanteer Python/C++ Profiler](https://github.com/dfeneyrou/palanteer) ⭐ 2,213 | 🐛 5 | 🌐 C++ | 📅 2026-10-12 - Profiler for both Python and C++
 * [KDiskMark](https://github.com/JonMagon/KDiskMark) ⭐ 1,742 | 🐛 45 | 🌐 C++ | 📅 2026-11-09 - Benchmarking Tool For SSD/HDD Drives
@@ -254,14 +258,14 @@ A curated list of awesome high performance computing resources.
 * [Caliper](https://github.com/LLNL/Caliper) ⭐ 425 | 🐛 40 | 🌐 C++ | 📅 2026-11-26 - A Performance Analysis Toolbox in a Library
 * [tinymembench](https://github.com/ssvb/tinymembench) ⭐ 420 | 🐛 21 | 🌐 C | 📅 2023-07-04 - A simple memory benchmark tool, focusing on benchmarking memory bandwidth and latency with minimal dependencies, suitable for various platforms.
 * [OpenCL Cross-Hardware PhysX Benchmarks](https://github.com/ProjectPhysX/OpenCL-Benchmark) ⭐ 339 | 🐛 11 | 🌐 C++ | 📅 2026-11-26 - Benchmark across all types of GPU, CPU
-* [flameox](https://github.com/morluto/flameox) ⭐ 246 | 🐛 45 | 🌐 Python | 📅 2026-11-30 - Profiling and optimization toolkit for agents that captures and compares evidence from native services, PyTorch, GPU kernels, and inference workloads.
-* [kerncraft](https://github.com/RRZE-HPC/kerncraft) ⭐ 99 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2026-07-01 - A tool for analytical modeling of loop performance and cache behavior on HPC systems.
+* [flameox](https://github.com/morluto/flameox) ⭐ 247 | 🐛 36 | 🌐 Python | 📅 2026-12-01 - Profiling and optimization toolkit for agents that captures and compares evidence from native services, PyTorch, GPU kernels, and inference workloads.
+* [kerncraft](https://github.com/RRZE-HPC/kerncraft) ⭐ 100 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2026-07-01 - A tool for analytical modeling of loop performance and cache behavior on HPC systems.
 * [The Bandwidth Benchmark](https://github.com/RRZE-HPC/TheBandwidthBenchmark/) ⭐ 67 | 🐛 1 | 🌐 C | 📅 2026-11-29 - A tool for measuring memory bandwidth across various CPUs and systems.
 * [JUPITER Benchmark Suite](https://github.com/FZJ-JSC/jubench) ⭐ 27 | 🐛 0 | 📅 2025-07-18 - The JUPITER Benchmark Suite incorporates 16 applications from various domains. It was designed for and used in the procurement of JUPITER, the first European exascale supercomputer.
 * [demonspawn](https://github.com/TACC/demonspawn) ⭐ 14 | 🐛 1 | 🌐 Python | 📅 2022-10-24 - A framework for automated execution of benchmarks and simulations, designed for HPC environments.
 * [vftrace](https://github.com/SX-Aurora/Vftrace) ⭐ 10 | 🐛 3 | 🌐 C | 📅 2026-09-15 - A tracing tool specifically designed for the NEC SX-Aurora TSUBASA Vector Engine, enabling detailed performance analysis of vectorized code.
-* [Pantheon](https://github.com/pantheongpu/pantheon) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-11-16 - A diagnostics and stress-testing suite for NVIDIA and AMD GPUs that verifies its results to detect silent data corruption and reads the error counters of each card before and after a run.
-* [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) ⭐ 3 | 🐛 0 | 🌐 Shell | 📅 2026-10-16 - A Bash script that benchmarks a Linux VPS or cloud node (sysbench CPU and memory, fio 4k random IOPS) in about a minute.
+* [Pantheon](https://github.com/pantheongpu/pantheon) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-11-16 - A diagnostics and stress-testing suite for NVIDIA and AMD GPUs that verifies its results to detect silent data corruption and reads the error counters of each card before and after a run. `AI-generated`
+* [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) ⭐ 3 | 🐛 0 | 🌐 Shell | 📅 2026-10-16 - A Bash script that benchmarks a Linux VPS or cloud node (sysbench CPU and memory, fio 4k random IOPS) in about a minute. `AI-generated`
 * [HPL benchmark](https://www.netlib.org/benchmark/hpl/) - The High Performance Linpack Benchmark for measuring floating-point computing power of systems.
 * [NASA parallel benchmark suite](https://www.nas.nasa.gov/software/npb.html) - A set of benchmarks designed to evaluate the performance of parallel supercomputers.
 * [papi](https://icl.utk.edu/papi/) - Provides standard APIs for accessing hardware performance counters available on modern microprocessors.
@@ -305,7 +309,7 @@ A curated list of awesome high performance computing resources.
 
 #### General Purpose Scientific Computing Libraries for HPC
 
-* [RunMat](https://github.com/runmat-org/runmat) ⭐ 278 | 🐛 6 | 🌐 Rust | 📅 2026-11-26 - MATLAB-syntax runtime with automatic CPU/GPU execution and fused array math kernels.
+* [RunMat](https://github.com/runmat-org/runmat) ⭐ 279 | 🐛 6 | 🌐 Rust | 📅 2026-11-26 - MATLAB-syntax runtime with automatic CPU/GPU execution and fused array math kernels.
 * [petsc](https://petsc.org/release/)
 * [ginkgo](https://ginkgo-project.github.io/)
 * [GSL](https://www.gnu.org/software/gsl/)
@@ -316,9 +320,9 @@ A curated list of awesome high performance computing resources.
 
 #### Misc.
 
-* [mimalloc memory allocator](https://github.com/microsoft/mimalloc) ⭐ 13,592 | 🐛 182 | 🌐 C | 📅 2026-11-30
-* [jemalloc memory allocator](https://github.com/jemalloc/jemalloc) ⭐ 11,292 | 🐛 375 | 🌐 C | 📅 2026-11-23
-* [tcmalloc memory allocator](https://github.com/google/tcmalloc) ⭐ 5,414 | 🐛 128 | 🌐 C++ | 📅 2026-11-29
+* [mimalloc memory allocator](https://github.com/microsoft/mimalloc) ⭐ 13,598 | 🐛 139 | 🌐 C | 📅 2026-12-01
+* [jemalloc memory allocator](https://github.com/jemalloc/jemalloc) ⭐ 11,296 | 🐛 375 | 🌐 C | 📅 2026-11-30
+* [tcmalloc memory allocator](https://github.com/google/tcmalloc) ⭐ 5,416 | 🐛 129 | 🌐 C++ | 📅 2026-11-30
 * [Horde memory allocator](https://github.com/emeryberger/Hoard) ⭐ 1,254 | 🐛 2 | 🌐 C++ | 📅 2026-11-19
 * [Software utilization at UK National Supercomputing Service, ARCHER2](https://www.archer2.ac.uk/support-access/status.html#software-usage-data)
 * [SIMD Info](https://simd.info)
@@ -355,7 +359,7 @@ A curated list of awesome high performance computing resources.
 
 ### CPU
 
-* [Apply M1/M2 AMX](https://github.com/corsix/amx) ⭐ 1,283 | 🐛 2 | 🌐 C | 📅 2024-12-26
+* [Apply M1/M2 AMX](https://github.com/corsix/amx) ⭐ 1,284 | 🐛 2 | 🌐 C | 📅 2024-12-26
 * [Wikichip](https://en.wikichip.org/wiki/WikiChip)
 * [Microarchitecture of Intel/AMD CPUs](https://www.agner.org/optimize/microarchitecture.pdf)
 * [Apple M1](https://en.wikipedia.org/wiki/Apple_M1)
@@ -400,6 +404,7 @@ A curated list of awesome high performance computing resources.
 ### Cloud
 
 * [Awesome Cloud HPC](https://github.com/kjrstory/awesome-cloud-hpc) ⭐ 33 | 🐛 11 | 📅 2024-11-06
+* [ComputeFinder free compute directory](https://computefinder.net/free-compute) - Dated, source linked guide to more than 50 free and funded compute programmes (national HPC allocations, EuroHPC AI Factories, research cloud credits), with eligibility and official next steps.
 
 #### Vendors
 
@@ -419,6 +424,8 @@ A curated list of awesome high performance computing resources.
 * [Lium - GPU marketplace, RTX 3090 to 8x B300 hosts, billed per second](https://lium.io/?utm_source=awesome-hpc\&utm_medium=listing)
 * [gpu.nz - GPU cloud, RTX 3060 to H200/B200, billed per minute](https://gpu.nz/en)
 * [CloudGPU - GPU cloud, RTX 3090 to RTX 5090 and A100 80G, billed per minute](https://cloudgpu.app/?utm_source=github\&utm_medium=referral\&utm_campaign=202611_seg10_student\&utm_content=gh_awesome_hpc)
+* [Apidly Cloud - managed GPU servers with ready-made AI templates, billed per second](https://apidly.com/?utm_source=github\&utm_medium=directory\&utm_campaign=awesome-hpc)
+* [GPUwerk - GPU cloud, dedicated NVIDIA DGX Spark (GB10, 128 GB unified memory), billed per minute](https://gpuwerk.com/)
 
 #### Articles/Papers
 
@@ -543,7 +550,7 @@ Continuously updated (no single publication year):
 
 #### Courses
 
-* [Performance Ninja Optimization Course](https://github.com/dendibakh/perf-ninja) ⭐ 3,943 | 🐛 13 | 🌐 C++ | 📅 2026-11-29
+* [Performance Ninja Optimization Course](https://github.com/dendibakh/perf-ninja) ⭐ 3,944 | 🐛 13 | 🌐 C++ | 📅 2026-11-30
 * [Vanderbilt - Intro to HPC](https://github.com/vanderbiltscl/SC3260_HPC) ⭐ 20 | 🐛 2 | 🌐 C | 📅 2020-05-05
 * [HPC Carpentry](https://www.hpc-carpentry.org/)
 * [Berkeley: Applications of Parallel Computers](https://sites.google.com/lbl.gov/cs267-spr2019/) - Detailed course on HPC
@@ -758,7 +765,7 @@ Continuously updated (no single publication year):
 #### Building Clusters/Virtual Clusters
 
 * [Slurm for dummies guide](https://github.com/SergioMEV/slurm-for-dummies) ⭐ 449 | 🐛 11 | 📅 2024-04-03
-* [Magic Castle - Terraform modules to replicate HPC in cloud](https://github.com/ComputeCanada/magic_castle) ⭐ 174 | 🐛 21 | 🌐 HCL | 📅 2026-11-25
+* [Magic Castle - Terraform modules to replicate HPC in cloud](https://github.com/ComputeCanada/magic_castle) ⭐ 174 | 🐛 21 | 🌐 HCL | 📅 2026-11-30
 * [FireHPC](https://github.com/rackslab/FireHPC) ⭐ 23 | 🐛 13 | 🌐 Python | 📅 2026-11-27
 * [Build a Beowulf cluster](https://github.com/darshanmandge/Cluster) ⭐ 5 | 🐛 0 | 📅 2019-01-15
 * [Resources for learning about HPC networks and storage r/HPC](https://www.reddit.com/r/HPC/comments/17o0q5d/resources_for_learning_about_hpc_networks_and/)
@@ -986,14 +993,19 @@ Continuously updated (no single publication year):
 ## Other Curated Lists
 
 * [Awesome Parallel Computing](https://github.com/taskflow/awesome-parallel-computing) ⭐ 811 | 🐛 1 | 📅 2026-11-11
-* [Fortran Codes On Github](https://github.com/Beliavsky/Fortran-code-on-GitHub) ⭐ 391 | 🐛 35 | 📅 2026-11-29
+* [Fortran Codes On Github](https://github.com/Beliavsky/Fortran-code-on-GitHub) ⭐ 391 | 🐛 35 | 📅 2026-11-30
 * [Awesome HPC](https://github.com/dstdev/awesome-hpc/) ⭐ 282 | 🐛 19 | 📅 2024-08-06
-* [Fortran Tools](https://github.com/Beliavsky/Fortran-Tools) ⭐ 151 | 🐛 0 | 📅 2026-11-28
+* [Fortran Tools](https://github.com/Beliavsky/Fortran-Tools) ⭐ 151 | 🐛 0 | 📅 2026-11-30
 * [Parallel Computing Guide](https://github.com/mikeroyal/Parallel-Computing-Guide) ⭐ 69 | 🐛 1 | 📅 2021-09-26
 * [Unawesome AI Fabric Engineering Resource List](https://github.com/Rewsr/unawesome-ai-fabric-engineering) ⭐ 39 | 🐛 0 | 🌐 Python | 📅 2026-10-08
 * [Awesome Cloud HPC](https://github.com/kjrstory/awesome-cloud-hpc) ⭐ 33 | 🐛 11 | 📅 2024-11-06
 * [Princeton resources on OpenMP](https://researchcomputing.princeton.edu/education/external-online-resources/openmp)
 * [Sig HPC Education](https://sighpceducation.acm.org/resources/hpcresources/)
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to submit a resource.
+Entries marked `AI-generated` are resources produced substantially by AI tools.
 
 ## Acknowledgements
 
@@ -1001,4 +1013,4 @@ This repo started from the great curated list <https://github.com/taskflow/aweso
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
